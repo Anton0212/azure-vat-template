@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/Azure/azure-dev/main/schemas/v1.0/azure.yaml.json
+name: vat-calculator
+metadata:
+  template: vanilla-js
+
+infra:
+  provider: bicep
+
+services:
+  web:
+    project: .
+    language: js
+    host: appservice
+    resourceName: vatcalc-uusia-01
+    docker:
+      enabled: false

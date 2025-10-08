@@ -1,0 +1,17 @@
+{
+  "name": "vat-calc",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "build": "echo \"No build step needed\"",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "Simple VAT calculator app using Express for Azure App Service deployment",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}

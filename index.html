@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8">
+  <title>ALV-laskuri</title>
+</head>
+<body>
+  <h2>ALV laskuri (25,5 %)</h2>
+  <label>Hinta ilman ALV: </label>
+  <input id="price" type="number" step="0.01">
+  <button onclick="calc()">Laske</button>
+  <p id="result"></p>
+
+  <script>
+    function calc() {
+      const price = parseFloat(document.getElementById('price').value);
+      if (isNaN(price)) return;
+      const vat = price * 0.255;
+      const total = price + vat;
+      document.getElementById('result').textContent =
+        `ALV: ${vat.toFixed(2)} €, yhteensä: ${total.toFixed(2)} €`;
+    }
+  </script>
+</body>
+</html>
